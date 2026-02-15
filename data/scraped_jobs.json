@@ -1,0 +1,950 @@
+[
+  {
+    "job_id": 1,
+    "title": "Backend Developer",
+    "company": "Dunzo",
+    "description": "Join our team as Backend Developer! We need someone with proven expertise in api, python, linux, fastapi. Minimum 4 years of professional experience required. Familiarity with tensorflow, mongodb, deep learning, docker, sql, django will be a plus. Great learning opportunities and mentorship from industry experts.",
+    "required_skills": [
+      "api",
+      "python",
+      "linux",
+      "fastapi",
+      "tensorflow",
+      "mongodb",
+      "deep learning",
+      "docker",
+      "sql",
+      "django"
+    ],
+    "min_experience": 4,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/1"
+  },
+  {
+    "job_id": 2,
+    "title": "Data Scientist",
+    "company": "Capgemini",
+    "description": "Data Scientist position open in our product engineering team. Must have 3+ years of experience working with scikit-learn, data analysis, pandas. Strong knowledge of machine learning, sql, numpy, python, opencv, html required. Competitive compensation package and excellent work-life balance.",
+    "required_skills": [
+      "scikit-learn",
+      "data analysis",
+      "pandas",
+      "machine learning",
+      "sql",
+      "numpy",
+      "python",
+      "opencv",
+      "html"
+    ],
+    "min_experience": 3,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/2"
+  },
+  {
+    "job_id": 3,
+    "title": "Backend Developer",
+    "company": "Groww",
+    "description": "Exciting opportunity for Backend Developer with 2+ years of experience. Technical requirements: docker, computer vision, api, fastapi, python, mongodb, git, sql, django. Looking for passionate individuals who love solving complex technical challenges. Flexible work environment and strong focus on innovation.",
+    "required_skills": [
+      "docker",
+      "computer vision",
+      "api",
+      "fastapi",
+      "python",
+      "mongodb",
+      "git",
+      "sql",
+      "django"
+    ],
+    "min_experience": 2,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/3"
+  },
+  {
+    "job_id": 4,
+    "title": "Embedded Systems Engineer",
+    "company": "Continental",
+    "description": "Embedded Systems Engineer position open in our product engineering team. Must have 4+ years of experience working with embedded systems, c++, c. Strong knowledge of postgresql, pandas, linux, python required. Competitive compensation package and excellent work-life balance.",
+    "required_skills": [
+      "embedded systems",
+      "c++",
+      "c",
+      "postgresql",
+      "pandas",
+      "linux",
+      "python"
+    ],
+    "min_experience": 4,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/4"
+  },
+  {
+    "job_id": 5,
+    "title": "Computer Vision Engineer",
+    "company": "Intel",
+    "description": "We are looking for a talented Computer Vision Engineer with 3+ years of hands-on experience. The ideal candidate should have strong expertise in pytorch, python, tensorflow. Additional experience with computer vision, matplotlib is highly desirable. Must have excellent problem-solving skills and ability to work in agile teams.",
+    "required_skills": [
+      "pytorch",
+      "python",
+      "tensorflow",
+      "computer vision",
+      "matplotlib",
+      "flask",
+      "opencv",
+      "deep learning"
+    ],
+    "min_experience": 3,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/5"
+  },
+  {
+    "job_id": 6,
+    "title": "AI/ML Engineer",
+    "company": "Tiger Analytics",
+    "description": "Join our team as AI/ML Engineer! We need someone with proven expertise in pytorch, tensorflow, java, python. Minimum 3 years of professional experience required. Familiarity with deep learning, nlp, machine learning will be a plus. Great learning opportunities and mentorship from industry experts.",
+    "required_skills": [
+      "pytorch",
+      "tensorflow",
+      "java",
+      "python",
+      "deep learning",
+      "nlp",
+      "machine learning"
+    ],
+    "min_experience": 3,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/6"
+  },
+  {
+    "job_id": 7,
+    "title": "Data Engineer",
+    "company": "Razorpay",
+    "description": "Data Engineer position open in our product engineering team. Must have 5+ years of experience working with api, java, mongodb. Strong knowledge of python, postgresql, aws, sql, pandas required. Competitive compensation package and excellent work-life balance.",
+    "required_skills": [
+      "api",
+      "java",
+      "mongodb",
+      "python",
+      "postgresql",
+      "aws",
+      "sql",
+      "pandas"
+    ],
+    "min_experience": 5,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/7"
+  },
+  {
+    "job_id": 8,
+    "title": "Research Scientist - Computer Vision",
+    "company": "Research Labs India",
+    "description": "Hiring experienced Research Scientist - Computer Vision for our Bangalore development center. Required technical skills: opencv, pytorch, node.js, python. Looking for candidates with minimum 5 years of relevant industry experience. Opportunity to work on cutting-edge projects using latest technologies including css, computer vision.",
+    "required_skills": [
+      "opencv",
+      "pytorch",
+      "node.js",
+      "python",
+      "css",
+      "computer vision",
+      "tensorflow",
+      "deep learning"
+    ],
+    "min_experience": 5,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/8"
+  },
+  {
+    "job_id": 9,
+    "title": "Backend Developer",
+    "company": "Dunzo",
+    "description": "Exciting opportunity for Backend Developer with 3+ years of experience. Technical requirements: api, django, html, docker, seaborn, python, fastapi, mongodb, r, sql. Looking for passionate individuals who love solving complex technical challenges. Flexible work environment and strong focus on innovation.",
+    "required_skills": [
+      "api",
+      "django",
+      "html",
+      "docker",
+      "seaborn",
+      "python",
+      "fastapi",
+      "mongodb",
+      "r",
+      "sql"
+    ],
+    "min_experience": 3,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/9"
+  },
+  {
+    "job_id": 10,
+    "title": "Data Scientist",
+    "company": "Cognizant",
+    "description": "Hiring experienced Data Scientist for our Bangalore development center. Required technical skills: numpy, machine learning, sql, python. Looking for candidates with minimum 4 years of relevant industry experience. Opportunity to work on cutting-edge projects using latest technologies including scikit-learn, matplotlib.",
+    "required_skills": [
+      "numpy",
+      "machine learning",
+      "sql",
+      "python",
+      "scikit-learn",
+      "matplotlib",
+      "azure",
+      "data analysis",
+      "linux",
+      "pandas"
+    ],
+    "min_experience": 4,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/10"
+  },
+  {
+    "job_id": 11,
+    "title": "Data Engineer",
+    "company": "Razorpay",
+    "description": "Data Engineer position open in our product engineering team. Must have 5+ years of experience working with mongodb, sql, jenkins. Strong knowledge of python, seaborn, pandas, aws, postgresql required. Competitive compensation package and excellent work-life balance.",
+    "required_skills": [
+      "mongodb",
+      "sql",
+      "jenkins",
+      "python",
+      "seaborn",
+      "pandas",
+      "aws",
+      "postgresql"
+    ],
+    "min_experience": 5,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/11"
+  },
+  {
+    "job_id": 12,
+    "title": "Machine Learning Engineer",
+    "company": "Ola",
+    "description": "Hiring experienced Machine Learning Engineer for our Bangalore development center. Required technical skills: pytorch, javascript, tensorflow, deep learning. Looking for candidates with minimum 4 years of relevant industry experience. Opportunity to work on cutting-edge projects using latest technologies including matplotlib, python.",
+    "required_skills": [
+      "pytorch",
+      "javascript",
+      "tensorflow",
+      "deep learning",
+      "matplotlib",
+      "python",
+      "machine learning",
+      "scikit-learn"
+    ],
+    "min_experience": 4,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/12"
+  },
+  {
+    "job_id": 13,
+    "title": "Data Analyst",
+    "company": "PwC",
+    "description": "We are looking for a talented Data Analyst with 1+ years of hands-on experience. The ideal candidate should have strong expertise in python, matplotlib, seaborn. Additional experience with opencv, sql is highly desirable. Must have excellent problem-solving skills and ability to work in agile teams.",
+    "required_skills": [
+      "python",
+      "matplotlib",
+      "seaborn",
+      "opencv",
+      "sql",
+      "pandas",
+      "data analysis"
+    ],
+    "min_experience": 1,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/13"
+  },
+  {
+    "job_id": 14,
+    "title": "Research Scientist - Computer Vision",
+    "company": "IIIT Bangalore",
+    "description": "We are looking for a talented Research Scientist - Computer Vision with 5+ years of hands-on experience. The ideal candidate should have strong expertise in computer vision, postgresql, tensorflow. Additional experience with deep learning, python is highly desirable. Must have excellent problem-solving skills and ability to work in agile teams.",
+    "required_skills": [
+      "computer vision",
+      "postgresql",
+      "tensorflow",
+      "deep learning",
+      "python",
+      "opencv",
+      "pytorch"
+    ],
+    "min_experience": 5,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/14"
+  },
+  {
+    "job_id": 15,
+    "title": "Embedded Systems Engineer",
+    "company": "Honeywell",
+    "description": "Hiring experienced Embedded Systems Engineer for our Bangalore development center. Required technical skills: api, python, c++, linux. Looking for candidates with minimum 5 years of relevant industry experience. Opportunity to work on cutting-edge projects using latest technologies including c, embedded systems.",
+    "required_skills": [
+      "api",
+      "python",
+      "c++",
+      "linux",
+      "c",
+      "embedded systems"
+    ],
+    "min_experience": 5,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/15"
+  },
+  {
+    "job_id": 16,
+    "title": "Research Scientist - Computer Vision",
+    "company": "Research Labs India",
+    "description": "We are looking for a talented Research Scientist - Computer Vision with 4+ years of hands-on experience. The ideal candidate should have strong expertise in javascript, computer vision, tensorflow. Additional experience with aws, pytorch is highly desirable. Must have excellent problem-solving skills and ability to work in agile teams.",
+    "required_skills": [
+      "javascript",
+      "computer vision",
+      "tensorflow",
+      "aws",
+      "pytorch",
+      "python",
+      "django",
+      "opencv",
+      "deep learning"
+    ],
+    "min_experience": 4,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/16"
+  },
+  {
+    "job_id": 17,
+    "title": "Computer Vision Engineer",
+    "company": "Intel",
+    "description": "Exciting opportunity for Computer Vision Engineer with 4+ years of experience. Technical requirements: deep learning, tensorflow, opencv, computer vision, azure, python, postgresql, pytorch. Looking for passionate individuals who love solving complex technical challenges. Flexible work environment and strong focus on innovation.",
+    "required_skills": [
+      "deep learning",
+      "tensorflow",
+      "opencv",
+      "computer vision",
+      "azure",
+      "python",
+      "postgresql",
+      "pytorch"
+    ],
+    "min_experience": 4,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/17"
+  },
+  {
+    "job_id": 18,
+    "title": "Computer Vision Engineer",
+    "company": "Continental",
+    "description": "Hiring experienced Computer Vision Engineer for our Bangalore development center. Required technical skills: python, vue, computer vision, opencv. Looking for candidates with minimum 5 years of relevant industry experience. Opportunity to work on cutting-edge projects using latest technologies including deep learning, tensorflow.",
+    "required_skills": [
+      "python",
+      "vue",
+      "computer vision",
+      "opencv",
+      "deep learning",
+      "tensorflow",
+      "pytorch"
+    ],
+    "min_experience": 5,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/18"
+  },
+  {
+    "job_id": 19,
+    "title": "Data Scientist",
+    "company": "Capgemini",
+    "description": "We are looking for a talented Data Scientist with 3+ years of hands-on experience. The ideal candidate should have strong expertise in sql, python, numpy. Additional experience with pandas, machine learning is highly desirable. Must have excellent problem-solving skills and ability to work in agile teams.",
+    "required_skills": [
+      "sql",
+      "python",
+      "numpy",
+      "pandas",
+      "machine learning",
+      "data analysis",
+      "scikit-learn",
+      "redis"
+    ],
+    "min_experience": 3,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/19"
+  },
+  {
+    "job_id": 20,
+    "title": "Python Developer",
+    "company": "Mphasis",
+    "description": "We are looking for a talented Python Developer with 5+ years of hands-on experience. The ideal candidate should have strong expertise in git, python, kubernetes. Additional experience with django, aws is highly desirable. Must have excellent problem-solving skills and ability to work in agile teams.",
+    "required_skills": [
+      "git",
+      "python",
+      "kubernetes",
+      "django",
+      "aws",
+      "sql",
+      "flask",
+      "matplotlib"
+    ],
+    "min_experience": 5,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/20"
+  },
+  {
+    "job_id": 21,
+    "title": "Full Stack Python Developer",
+    "company": "Postman",
+    "description": "Full Stack Python Developer position open in our product engineering team. Must have 4+ years of experience working with django, sql, react. Strong knowledge of javascript, fastapi, python, git required. Competitive compensation package and excellent work-life balance.",
+    "required_skills": [
+      "django",
+      "sql",
+      "react",
+      "javascript",
+      "fastapi",
+      "python",
+      "git"
+    ],
+    "min_experience": 4,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/21"
+  },
+  {
+    "job_id": 22,
+    "title": "Data Analyst",
+    "company": "EY",
+    "description": "Exciting opportunity for Data Analyst with 2+ years of experience. Technical requirements: seaborn, python, html, matplotlib, data analysis, sql, pandas, deep learning. Looking for passionate individuals who love solving complex technical challenges. Flexible work environment and strong focus on innovation.",
+    "required_skills": [
+      "seaborn",
+      "python",
+      "html",
+      "matplotlib",
+      "data analysis",
+      "sql",
+      "pandas",
+      "deep learning"
+    ],
+    "min_experience": 2,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/22"
+  },
+  {
+    "job_id": 23,
+    "title": "Embedded Systems Engineer",
+    "company": "Robert Bosch",
+    "description": "We are looking for a talented Embedded Systems Engineer with 2+ years of hands-on experience. The ideal candidate should have strong expertise in python, embedded systems, linux. Additional experience with c++, mongodb is highly desirable. Must have excellent problem-solving skills and ability to work in agile teams.",
+    "required_skills": [
+      "python",
+      "embedded systems",
+      "linux",
+      "c++",
+      "mongodb",
+      "c",
+      "tensorflow"
+    ],
+    "min_experience": 2,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/23"
+  },
+  {
+    "job_id": 24,
+    "title": "AI/ML Engineer",
+    "company": "Tiger Analytics",
+    "description": "Exciting opportunity for AI/ML Engineer with 4+ years of experience. Technical requirements: nlp, opencv, pytorch, deep learning, vue, machine learning, python, tensorflow, jenkins. Looking for passionate individuals who love solving complex technical challenges. Flexible work environment and strong focus on innovation.",
+    "required_skills": [
+      "nlp",
+      "opencv",
+      "pytorch",
+      "deep learning",
+      "vue",
+      "machine learning",
+      "python",
+      "tensorflow",
+      "jenkins"
+    ],
+    "min_experience": 4,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/24"
+  },
+  {
+    "job_id": 25,
+    "title": "Computer Vision Engineer",
+    "company": "Intel",
+    "description": "We are looking for a talented Computer Vision Engineer with 4+ years of hands-on experience. The ideal candidate should have strong expertise in computer vision, tensorflow, kubernetes. Additional experience with fastapi, python is highly desirable. Must have excellent problem-solving skills and ability to work in agile teams.",
+    "required_skills": [
+      "computer vision",
+      "tensorflow",
+      "kubernetes",
+      "fastapi",
+      "python",
+      "opencv",
+      "pytorch",
+      "deep learning",
+      "react"
+    ],
+    "min_experience": 4,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/25"
+  },
+  {
+    "job_id": 26,
+    "title": "Research Scientist - Computer Vision",
+    "company": "Research Labs India",
+    "description": "We are looking for a talented Research Scientist - Computer Vision with 5+ years of hands-on experience. The ideal candidate should have strong expertise in computer vision, pytorch, python. Additional experience with tensorflow, deep learning is highly desirable. Must have excellent problem-solving skills and ability to work in agile teams.",
+    "required_skills": [
+      "computer vision",
+      "pytorch",
+      "python",
+      "tensorflow",
+      "deep learning",
+      "docker",
+      "opencv"
+    ],
+    "min_experience": 5,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/26"
+  },
+  {
+    "job_id": 27,
+    "title": "Computer Vision Engineer",
+    "company": "Continental",
+    "description": "Hiring experienced Computer Vision Engineer for our Bangalore development center. Required technical skills: react, numpy, tensorflow, pytorch. Looking for candidates with minimum 3 years of relevant industry experience. Opportunity to work on cutting-edge projects using latest technologies including opencv, computer vision.",
+    "required_skills": [
+      "react",
+      "numpy",
+      "tensorflow",
+      "pytorch",
+      "opencv",
+      "computer vision",
+      "python",
+      "deep learning"
+    ],
+    "min_experience": 3,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/27"
+  },
+  {
+    "job_id": 28,
+    "title": "Backend Developer",
+    "company": "Groww",
+    "description": "Join our team as Backend Developer! We need someone with proven expertise in fastapi, django, docker, r. Minimum 2 years of professional experience required. Familiarity with sql, python, mongodb, api will be a plus. Great learning opportunities and mentorship from industry experts.",
+    "required_skills": [
+      "fastapi",
+      "django",
+      "docker",
+      "r",
+      "sql",
+      "python",
+      "mongodb",
+      "api"
+    ],
+    "min_experience": 2,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/28"
+  },
+  {
+    "job_id": 29,
+    "title": "Research Scientist - Computer Vision",
+    "company": "Research Labs India",
+    "description": "Research Scientist - Computer Vision position open in our product engineering team. Must have 4+ years of experience working with opencv, python, deep learning. Strong knowledge of pandas, javascript, computer vision, pytorch, tensorflow, node.js required. Competitive compensation package and excellent work-life balance.",
+    "required_skills": [
+      "opencv",
+      "python",
+      "deep learning",
+      "pandas",
+      "javascript",
+      "computer vision",
+      "pytorch",
+      "tensorflow",
+      "node.js"
+    ],
+    "min_experience": 4,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/29"
+  },
+  {
+    "job_id": 30,
+    "title": "Data Engineer",
+    "company": "Zomato",
+    "description": "Join our team as Data Engineer! We need someone with proven expertise in django, pandas, mongodb, python. Minimum 3 years of professional experience required. Familiarity with aws, postgresql, sql will be a plus. Great learning opportunities and mentorship from industry experts.",
+    "required_skills": [
+      "django",
+      "pandas",
+      "mongodb",
+      "python",
+      "aws",
+      "postgresql",
+      "sql"
+    ],
+    "min_experience": 3,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/30"
+  },
+  {
+    "job_id": 31,
+    "title": "Embedded Systems Engineer",
+    "company": "Continental",
+    "description": "Exciting opportunity for Embedded Systems Engineer with 3+ years of experience. Technical requirements: git, mysql, embedded systems, python, c++, c, linux. Looking for passionate individuals who love solving complex technical challenges. Flexible work environment and strong focus on innovation.",
+    "required_skills": [
+      "git",
+      "mysql",
+      "embedded systems",
+      "python",
+      "c++",
+      "c",
+      "linux"
+    ],
+    "min_experience": 3,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/31"
+  },
+  {
+    "job_id": 32,
+    "title": "Backend Developer",
+    "company": "PhonePe",
+    "description": "Backend Developer position open in our product engineering team. Must have 3+ years of experience working with api, sql, docker. Strong knowledge of django, azure, fastapi, mongodb, python required. Competitive compensation package and excellent work-life balance.",
+    "required_skills": [
+      "api",
+      "sql",
+      "docker",
+      "django",
+      "azure",
+      "fastapi",
+      "mongodb",
+      "python"
+    ],
+    "min_experience": 3,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/32"
+  },
+  {
+    "job_id": 33,
+    "title": "Deep Learning Engineer",
+    "company": "Mad Street Den",
+    "description": "Hiring experienced Deep Learning Engineer for our Bangalore development center. Required technical skills: pytorch, tensorflow, django, seaborn. Looking for candidates with minimum 4 years of relevant industry experience. Opportunity to work on cutting-edge projects using latest technologies including deep learning, computer vision.",
+    "required_skills": [
+      "pytorch",
+      "tensorflow",
+      "django",
+      "seaborn",
+      "deep learning",
+      "computer vision",
+      "python",
+      "mongodb"
+    ],
+    "min_experience": 4,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/33"
+  },
+  {
+    "job_id": 34,
+    "title": "Data Analyst",
+    "company": "EY",
+    "description": "Join our team as Data Analyst! We need someone with proven expertise in pandas, matplotlib, mysql, seaborn. Minimum 1 years of professional experience required. Familiarity with python, data analysis, sql will be a plus. Great learning opportunities and mentorship from industry experts.",
+    "required_skills": [
+      "pandas",
+      "matplotlib",
+      "mysql",
+      "seaborn",
+      "python",
+      "data analysis",
+      "sql"
+    ],
+    "min_experience": 1,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/34"
+  },
+  {
+    "job_id": 35,
+    "title": "Embedded Systems Engineer",
+    "company": "GE Healthcare",
+    "description": "Hiring experienced Embedded Systems Engineer for our Bangalore development center. Required technical skills: pytorch, linux, c, scipy. Looking for candidates with minimum 2 years of relevant industry experience. Opportunity to work on cutting-edge projects using latest technologies including embedded systems, python.",
+    "required_skills": [
+      "pytorch",
+      "linux",
+      "c",
+      "scipy",
+      "embedded systems",
+      "python",
+      "c++"
+    ],
+    "min_experience": 2,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/35"
+  },
+  {
+    "job_id": 36,
+    "title": "Data Engineer",
+    "company": "CRED",
+    "description": "Exciting opportunity for Data Engineer with 5+ years of experience. Technical requirements: pytorch, postgresql, seaborn, aws, pandas, angular, sql, mongodb, python. Looking for passionate individuals who love solving complex technical challenges. Flexible work environment and strong focus on innovation.",
+    "required_skills": [
+      "pytorch",
+      "postgresql",
+      "seaborn",
+      "aws",
+      "pandas",
+      "angular",
+      "sql",
+      "mongodb",
+      "python"
+    ],
+    "min_experience": 5,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/36"
+  },
+  {
+    "job_id": 37,
+    "title": "AI/ML Engineer",
+    "company": "LatentView",
+    "description": "Join our team as AI/ML Engineer! We need someone with proven expertise in pytorch, python, machine learning, nlp. Minimum 4 years of professional experience required. Familiarity with deep learning, data analysis, tensorflow will be a plus. Great learning opportunities and mentorship from industry experts.",
+    "required_skills": [
+      "pytorch",
+      "python",
+      "machine learning",
+      "nlp",
+      "deep learning",
+      "data analysis",
+      "tensorflow"
+    ],
+    "min_experience": 4,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/37"
+  },
+  {
+    "job_id": 38,
+    "title": "Data Engineer",
+    "company": "PhonePe",
+    "description": "Exciting opportunity for Data Engineer with 3+ years of experience. Technical requirements: mongodb, aws, sql, pandas, azure, nlp, python, pytorch, postgresql. Looking for passionate individuals who love solving complex technical challenges. Flexible work environment and strong focus on innovation.",
+    "required_skills": [
+      "mongodb",
+      "aws",
+      "sql",
+      "pandas",
+      "azure",
+      "nlp",
+      "python",
+      "pytorch",
+      "postgresql"
+    ],
+    "min_experience": 3,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/38"
+  },
+  {
+    "job_id": 39,
+    "title": "Full Stack Python Developer",
+    "company": "Postman",
+    "description": "Full Stack Python Developer position open in our product engineering team. Must have 2+ years of experience working with aws, react, git. Strong knowledge of django, python, javascript, sql required. Competitive compensation package and excellent work-life balance.",
+    "required_skills": [
+      "aws",
+      "react",
+      "git",
+      "django",
+      "python",
+      "javascript",
+      "sql"
+    ],
+    "min_experience": 2,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/39"
+  },
+  {
+    "job_id": 40,
+    "title": "Research Scientist - Computer Vision",
+    "company": "Research Labs India",
+    "description": "Research Scientist - Computer Vision position open in our product engineering team. Must have 4+ years of experience working with c, tensorflow, python. Strong knowledge of pytorch, deep learning, api, computer vision, opencv required. Competitive compensation package and excellent work-life balance.",
+    "required_skills": [
+      "c",
+      "tensorflow",
+      "python",
+      "pytorch",
+      "deep learning",
+      "api",
+      "computer vision",
+      "opencv"
+    ],
+    "min_experience": 4,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/40"
+  },
+  {
+    "job_id": 41,
+    "title": "Embedded Systems Engineer",
+    "company": "Harman",
+    "description": "Hiring experienced Embedded Systems Engineer for our Bangalore development center. Required technical skills: python, c++, c, linux. Looking for candidates with minimum 3 years of relevant industry experience. Opportunity to work on cutting-edge projects using latest technologies including docker, embedded systems.",
+    "required_skills": [
+      "python",
+      "c++",
+      "c",
+      "linux",
+      "docker",
+      "embedded systems",
+      "jenkins"
+    ],
+    "min_experience": 3,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/41"
+  },
+  {
+    "job_id": 42,
+    "title": "AI/ML Engineer",
+    "company": "Tiger Analytics",
+    "description": "We are looking for a talented AI/ML Engineer with 6+ years of hands-on experience. The ideal candidate should have strong expertise in python, c++, react. Additional experience with pytorch, machine learning is highly desirable. Must have excellent problem-solving skills and ability to work in agile teams.",
+    "required_skills": [
+      "python",
+      "c++",
+      "react",
+      "pytorch",
+      "machine learning",
+      "nlp",
+      "deep learning",
+      "tensorflow",
+      "flask"
+    ],
+    "min_experience": 6,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/42"
+  },
+  {
+    "job_id": 43,
+    "title": "Backend Developer",
+    "company": "Zerodha",
+    "description": "Backend Developer position open in our product engineering team. Must have 3+ years of experience working with sql, python, kubernetes. Strong knowledge of django, react, mongodb, docker, fastapi, api required. Competitive compensation package and excellent work-life balance.",
+    "required_skills": [
+      "sql",
+      "python",
+      "kubernetes",
+      "django",
+      "react",
+      "mongodb",
+      "docker",
+      "fastapi",
+      "api"
+    ],
+    "min_experience": 3,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/43"
+  },
+  {
+    "job_id": 44,
+    "title": "Data Analyst",
+    "company": "Deloitte",
+    "description": "Join our team as Data Analyst! We need someone with proven expertise in sql, seaborn, html, matplotlib. Minimum 3 years of professional experience required. Familiarity with data analysis, python, pandas, keras, computer vision will be a plus. Great learning opportunities and mentorship from industry experts.",
+    "required_skills": [
+      "sql",
+      "seaborn",
+      "html",
+      "matplotlib",
+      "data analysis",
+      "python",
+      "pandas",
+      "keras",
+      "computer vision"
+    ],
+    "min_experience": 3,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/44"
+  },
+  {
+    "job_id": 45,
+    "title": "Embedded Systems Engineer",
+    "company": "Continental",
+    "description": "We are looking for a talented Embedded Systems Engineer with 5+ years of hands-on experience. The ideal candidate should have strong expertise in embedded systems, python, vue. Additional experience with linux, c is highly desirable. Must have excellent problem-solving skills and ability to work in agile teams.",
+    "required_skills": [
+      "embedded systems",
+      "python",
+      "vue",
+      "linux",
+      "c",
+      "c++"
+    ],
+    "min_experience": 5,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/45"
+  },
+  {
+    "job_id": 46,
+    "title": "Full Stack Python Developer",
+    "company": "Freshworks",
+    "description": "Join our team as Full Stack Python Developer! We need someone with proven expertise in react, django, git, opencv. Minimum 2 years of professional experience required. Familiarity with python, javascript, css, sql will be a plus. Great learning opportunities and mentorship from industry experts.",
+    "required_skills": [
+      "react",
+      "django",
+      "git",
+      "opencv",
+      "python",
+      "javascript",
+      "css",
+      "sql"
+    ],
+    "min_experience": 2,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/46"
+  },
+  {
+    "job_id": 47,
+    "title": "Data Analyst",
+    "company": "EY",
+    "description": "Hiring experienced Data Analyst for our Bangalore development center. Required technical skills: node.js, pandas, python, sql. Looking for candidates with minimum 2 years of relevant industry experience. Opportunity to work on cutting-edge projects using latest technologies including data analysis, seaborn.",
+    "required_skills": [
+      "node.js",
+      "pandas",
+      "python",
+      "sql",
+      "data analysis",
+      "seaborn",
+      "css",
+      "django",
+      "matplotlib"
+    ],
+    "min_experience": 2,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/47"
+  },
+  {
+    "job_id": 48,
+    "title": "Python Developer",
+    "company": "HCL Technologies",
+    "description": "Hiring experienced Python Developer for our Bangalore development center. Required technical skills: numpy, python, nlp, r. Looking for candidates with minimum 5 years of relevant industry experience. Opportunity to work on cutting-edge projects using latest technologies including django, git.",
+    "required_skills": [
+      "numpy",
+      "python",
+      "nlp",
+      "r",
+      "django",
+      "git",
+      "sql",
+      "flask"
+    ],
+    "min_experience": 5,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/48"
+  },
+  {
+    "job_id": 49,
+    "title": "Embedded Systems Engineer",
+    "company": "Continental",
+    "description": "Embedded Systems Engineer position open in our product engineering team. Must have 3+ years of experience working with python, embedded systems, c++. Strong knowledge of machine learning, c, linux required. Competitive compensation package and excellent work-life balance.",
+    "required_skills": [
+      "python",
+      "embedded systems",
+      "c++",
+      "machine learning",
+      "c",
+      "linux"
+    ],
+    "min_experience": 3,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/49"
+  },
+  {
+    "job_id": 50,
+    "title": "Data Analyst",
+    "company": "McKinsey",
+    "description": "Join our team as Data Analyst! We need someone with proven expertise in python, computer vision, pandas, data analysis. Minimum 2 years of professional experience required. Familiarity with sql, matplotlib, java, seaborn, linux will be a plus. Great learning opportunities and mentorship from industry experts.",
+    "required_skills": [
+      "python",
+      "computer vision",
+      "pandas",
+      "data analysis",
+      "sql",
+      "matplotlib",
+      "java",
+      "seaborn",
+      "linux"
+    ],
+    "min_experience": 2,
+    "source": "JobMarket",
+    "url": "https://careers.example.com/job/50"
+  }
+]
